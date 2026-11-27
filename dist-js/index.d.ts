@@ -69,7 +69,7 @@ declare enum HttpMethod {
  *
  * @since 2.0.0
  */
-declare function upload(url: string, filePath: string, progressHandler?: ProgressHandler, headers?: Map<string, string>, method?: HttpMethod): Promise<string>;
+declare function upload(url: string, filePath: string, progressHandler?: ProgressHandler, headers?: Record<string, string> | Map<string, string>, method?: HttpMethod): Promise<string>;
 /**
  * Downloads a file from a given URL and writes it to the given path on disk.
  *
@@ -96,5 +96,5 @@ declare function upload(url: string, filePath: string, progressHandler?: Progres
  *
  * @since 2.0.0
  */
-declare function download(url: string, filePath: string, progressHandler?: ProgressHandler, headers?: Map<string, string>, body?: string): Promise<void>;
+declare function download(url: string, filePath: string, progressHandler?: ProgressHandler, headers?: Record<string, string> | Map<string, string>, body?: string): Promise<void>;
 export { download, upload, HttpMethod };

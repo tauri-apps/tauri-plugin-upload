@@ -54,7 +54,7 @@ exports.HttpMethod = void 0;
  * @since 2.0.0
  */
 async function upload(url, filePath, progressHandler, 
-// TODO: V3 - Combine headers and methods into one `options` object
+// TODO: V3 - Combine headers and methods into one `options` object, switch to HeadersInit
 headers, method) {
     const ids = new Uint32Array(1);
     window.crypto.getRandomValues(ids);
